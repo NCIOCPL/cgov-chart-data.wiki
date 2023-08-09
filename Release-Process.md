@@ -9,7 +9,7 @@ After updated data is uploaded (see the [maintenance documentation](https://team
 3. `cd <DIR>`
 4. `git clone https://github.com/NCIOCPL/cgov-chart-data`
 5. `cd cgov-chart-data`
-6. Create a GitHub Release (uses the [hub](https://github.com/github/hub/) tool.  https://hub.github.com/
+6. Create a GitHub Release (uses the [hub](https://github.com/github/hub/) tool.  https://hub.github.com/)
    - `hub release create -t <COMMIT_HASH> -m "<VERSION> Release" <VERSION>`
    - Where `<COMMIT_HASH>` is the hash from step 1, and `<VERSION>` is  the release version number.
 7. Merge commit to `main`

@@ -16,9 +16,9 @@ After updated data is uploaded (see the [maintenance documentation](https://team
      - `<DATE>` is the "go live" date in human-friendly format (e.g. `August 16, 2023`)
      - `<VERSION>` is  the "go live" date in sort-friendly format (e.g. `2023-08-16`)
 7. Merge commit to `main`
-   1. git checkout main
-   2. git merge --no-ff <COMMIT_HASH> -m "Merging <VERSION> release to main"
-   3. git push
+   1. `git checkout main`
+   2. `git merge --no-ff <COMMIT_HASH> -m "Merging <VERSION> release to main"`
+   3. `git push`
 7. Merge commit to `develop` unless there is an active release branch; if there is an active release branch, merge there. (When the release goes, it will get into `develop`!)
    1. `git checkout develop`
    2. `git merge --no-ff <COMMIT_HASH> -m "Merging <VERSION> release to develop"`

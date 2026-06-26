@@ -1,4 +1,4 @@
-| Page Title | Prod URL | Chart Title | Chart ID | Media File Name | Content Block Name | GH File | Active? |
+| Page Title | Prod URL | Chart Title | Chart ID | Media File Name | Content Block Name | Json File | Active? |
 |---|---|---|---|---|---|---|---|
 | AIDS Funding History | https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/aids-funding | AIDS Funding History | NCI-Chart__aids-funding | factbook-aids-funding | aids-funding | aids-funding | Yes |
 | Professional Judgment and Appropriations | https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/bypass-appropriations | Historical Budget Comparison | NCI-Chart__appropriations | factbook-bypass-appropriations | Highcharts-HTML-Bypass-Appropriation | bypass-appropriations | Yes |
